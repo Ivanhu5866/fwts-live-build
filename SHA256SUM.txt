@@ -1,2 +1,3 @@
 # SHA256 checksums for fwts-live images
 # Format: <sha256>  <filename>
+4e7277212dec55789059d2b7032a51d2d22a34c29e607479a381072fe6176ba4  fwts-live-26.11.00-x86_64.img.xz
